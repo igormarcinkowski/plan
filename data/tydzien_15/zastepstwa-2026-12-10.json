@@ -1,5 +1,60 @@
 [
     [
+        "Ł Dolski",
+        "1",
+        "Wychowanie fizyczne",
+        "Uczniowie przychodzą później",
+        "brak",
+        "niepoinformowani - świetlica"
+    ],
+    [
+        "Ł Dolski",
+        "2",
+        "Wychowanie fizyczne",
+        "Zajęcia Świetlicowe",
+        "brak",
+        "brak"
+    ],
+    [
+        "Ł Dolski",
+        "3",
+        "Wychowanie fizyczne",
+        "Zajęcia Świetlicowe",
+        "brak",
+        "brak"
+    ],
+    [
+        "Ł Dolski",
+        "4",
+        "Wychowanie fizyczne",
+        "Hala3",
+        "M. Wojtecka-Ratajczak",
+        "klasa niech oczekuje na nauczyciela w świetlicy"
+    ],
+    [
+        "Ł Dolski",
+        "5",
+        "Wychowanie fizyczne",
+        "Hala3",
+        "M. Wojtecka-Ratajczak",
+        "brak"
+    ],
+    [
+        "Ł Dolski",
+        "6",
+        "Wychowanie fizyczne",
+        "Zajęcia Świetlicowe",
+        "brak",
+        "brak"
+    ],
+    [
+        "Ł Dolski",
+        "brak",
+        "brak",
+        "brak",
+        "brak"
+    ],
+    [
         "M Geruzel",
         "2",
         "5 J",
@@ -190,8 +245,8 @@
         "E Łabuńska",
         "7",
         "2 D",
-        "110",
-        "P. Kulpa",
+        "Zajęcia Świetlicowe",
+        "brak",
         "brak"
     ],
     [
@@ -243,6 +298,69 @@
     ],
     [
         "T Poćwiardowski",
+        "brak",
+        "brak",
+        "brak",
+        "brak"
+    ],
+    [
+        "M Rybacka",
+        "1",
+        "3 A",
+        "Uczniowie przychodzą później",
+        "brak",
+        "niepoinformowani - świetlica"
+    ],
+    [
+        "M Rybacka",
+        "2",
+        "4 B",
+        "Uczniowie przychodzą później",
+        "brak",
+        "brak"
+    ],
+    [
+        "M Rybacka",
+        "3",
+        "3 D",
+        "Okienko dla uczniów",
+        "brak",
+        "brak"
+    ],
+    [
+        "M Rybacka",
+        "4",
+        "2 F",
+        "306",
+        "A. Nowak",
+        "historia"
+    ],
+    [
+        "M Rybacka",
+        "5",
+        "2 H",
+        "Zajęcia Świetlicowe",
+        "brak",
+        "brak"
+    ],
+    [
+        "M Rybacka",
+        "6",
+        "4 E",
+        "306",
+        "M. Baranowska",
+        "std"
+    ],
+    [
+        "M Rybacka",
+        "7",
+        "3 F",
+        "306",
+        "D. Musierowicz",
+        "edu_zdrowotna"
+    ],
+    [
+        "M Rybacka",
         "brak",
         "brak",
         "brak",
